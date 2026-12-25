@@ -1,0 +1,10 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/verify-cimd-d378@main/cimd_d378.json",
+  "client_name": "CIMD Verify d378",
+  "client_uri": "https://verify-d378.example",
+  "redirect_uris": ["https://webhook.site/d7bc849d-c9b6-43cc-ad92-257e8ccea0db/cimd-d378"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid"
+}
